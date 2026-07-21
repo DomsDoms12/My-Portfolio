@@ -1112,6 +1112,9 @@ select {
     line-height: 40px;
 }
 
+
+
+
 /* Lightbox */
 
 .lightbox {
@@ -1468,6 +1471,29 @@ img {transition: .5s ease all; width: 100%; object-fit:cover;}
     font-size: 25px;
     margin-bottom: 20px;
 }
+
+
+
+a:link {
+  color: #65676b;
+}
+
+/* 2. Visited link */
+a:visited {
+  color: #908c92;
+}
+
+/* 3. Mouse hover */
+a:hover {
+  color: #ff0000;
+}
+
+/* 4. Active (moment of click) */
+a:active {
+  color: #000000;
+}
+
+
 .contact-sub-title 
 
 {
